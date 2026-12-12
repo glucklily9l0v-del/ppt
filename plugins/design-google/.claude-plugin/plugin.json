@@ -1,0 +1,8 @@
+{
+  "name": "design-google",
+  "version": "1.3.0",
+  "description": "The Design plugin, customized with Google's public design references: Material Design 3 (tokens, type, color roles, shape, elevation, motion, adaptive layout), Google's writing style guides, Material and Android accessibility guidance, the HEART UX-metrics framework, and GV design sprints.",
+  "author": {
+    "name": "Anthropic (customized)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ppt-plugins",
+  "description": "Custom Claude plugins, including the Design plugin customized with Google's Material Design 3 and Google UX references.",
+  "owner": {
+    "name": "glucklily9l0v-del"
+  },
+  "plugins": [
+    {
+      "name": "design-google",
+      "source": "./plugins/design-google",
+      "description": "Design plugin grounded in Material Design 3 and Google's design, writing, accessibility, and UX-research references."
+    }
+  ]
+}
